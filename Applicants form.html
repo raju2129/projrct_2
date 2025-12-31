@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+          content="width=device-width, initial-scale=1.0">
+		  <title> application form </title>
+</head>		  
+	<body>
+	<form>
+		<table border="0" cellspacing="0" cellpadding="5" align="center" width ="75%" height="100">
+		<thead>
+			<caption><h2><u>APPLICATION FORM</u></h2></caption>
+				<tr>
+				<td>
+					<fieldset>
+					<legend align ="center"><u>Personal information</u></legend>
+					<table border="0" width="100%">
+					<tr>
+					<td>Applicant's fullname</td>
+					<td>	
+						<label for="fname"></label>
+							<select id="fname" name="name" size="0"  >
+							<option value="Select">Select</option>
+							<option value="mr">Mr</option>
+							<option value="miss">Miss</option>
+								
+						<label for "fname"></label>
+						<input type="text" id="fname" name="fname" accesskey="1" placeholder="Enter Your Name">
+					</td>		
+					<td>Care of </td>
+					<td>
+						<input type="radio" id="parents" name="parent" value="parents" required checked>
+						<label for="parents">Parents</label>
+				
+						<input type="radio" id="guardian" name="Guardian" value="Gaurdian">
+						<label for="guardian">Guardian</label>
+					</td>	
+					</tr>
+					<tr>
+					<td>Father Name</td>
+					<td>
+						<label for="fname"></label>
+							<select id="fname" name="name" size="0" >
+							<option value="mr">mr</option>
+						<label for "fname"></label>
+						<input type="text" id="fname" name="fname">	
+					</td>
+					<td>Mother name</td>
+					<td>
+						<label for="name"></label>
+							<select id="name" name="name" size="0" >
+							<option value="mrs">Mrs</option>
+						<label for "mname"></label>
+						<input type="text" id="mname" name="mname">	
+					</td>
+					</tr>
+					<tr>
+					<td>Gender</td>
+					<td>
+						<input type="radio" id="male" name="Gender" value="Male">
+						<label for="male">Male</label>
+						
+						<input type="radio" id="female" name="Gender" value="Gender">
+						<label for="female">Female</label>
+							
+						<input type="radio" id="others" name="Gender" value="Gender">
+						<label for="female">Others</label>	
+					</td>
+					<td>Date Of Birth</td>
+					<td>
+						<label for ="date" ></label>
+						<input type="date" id="date" name="date of Birth">
+					</td>
+					</tr>
+					<tr>
+					<td>Marital status</td>
+					<td>
+						<label for="mstatus"></label>
+							<select id="mstatus" name="status" size="0">
+							<option value="select">Select</option>
+							<option value="married">Married</option>
+							<option value="unmarried">Unmarried</option>
+					</td>
+					<td>Categery</td>
+					<td>
+						<label for="categery"></label>
+							<select id="Categery" name="categery" size="0" >
+							<option value="select">Select</option>
+							<option value="obc">OBC</option>
+							<option value="sc">SC</option>
+							<option value="st">ST</option>
+					</td>
+					</tr>
+					<tr>
+					<td>Handicapped</td>
+					<td>
+						<input type="radio" id="male" name="Gender" value="Male">
+						<label for="male">No</label>
+						
+						<input type="radio" id="female" name="Gender" value="Gender">
+						<label for="female">Yes</label>
+					</td>
+					<td>Ex-Serviceman</td>
+					<td>
+						<input type="radio" id="male" name="Gender" value="Male">
+						<label for="male">No</label>
+						
+						<input type="radio" id="female" name="Gender" value="Gender">
+						<label for="female">Yes</label>
+					</td>	
+					</tr>
+					<td>EWS</td>
+					<td>
+						<input type="radio" id="male" name="Gender" value="Male">
+						<label for="male">No</label>
+						
+						<input type="radio" id="female" name="Gender" value="Gender">
+						<label for="female">Yes</label>
+					</td>
+					<td>Religion</td>
+					<td>
+						<label for="religion"></label>
+							<select id="religion" name="religion" size="0" >
+							<option value="select">Select</option>
+							<option value="hindu">Hindu</option>
+							<option value="muslim">Muslim</option>
+					</td>
+					
+				</table>
+					</fieldset>
+					<fieldset>
+					<legend align= "center"><u> Contact Details</u></legend>
+					<table border="0" width="100%">
+						<tr>
+							<td>Mobile number</td>
+							<td>
+								<label for "phoneno"></label>
+								<input type="number" id="phoneno" name="fname">	
+							</td>
+							<td>Email</td>
+							<td>
+								<label for "email"></label>
+								<input type="email"accesskey="9" id="email" name="email" placeholder="Enter your mail">
+							</td>	
+						</tr>
+						<tr>
+							<td>Address Line 1</td>
+							<td>
+								<label for "adname"></label>
+								<input type="text" id="adname" name="adname"  placeholder="Enter Your address">
+							</td>
+							<td>Address Line 2</td>	
+							<td>
+								<label for "ad2name"></label>
+								<input type="text" id="ad2name" name="fname"  placeholder="Enter Your address">
+							</td>		
+						</tr>
+						<tr>
+							<td>City</td>
+							<td>
+								<label for "city"></label>
+								<input type="text" id="city" name="city" placeholder="Enter Your city">
+							</td>
+							<td>State</td>
+							<td>
+								<label for="name"></label>
+								<select id="married" name="name" size="0" >
+								<option value="select">select</option>
+								<option value="anathapur">Ananthapur</option>
+								<option value="puttaparthi">Puttaparthi</option>
+								<option value="Kurnool">Kurnool</option>
+								<option value="Kadapa">Kadapa</option>
+							</td>
+							</tr>
+							<tr>
+								<td>Zip Code</td>
+								<td>
+									<label for ="code"></label>
+									<input type="number" id="code" size="0" name="name">
+								</td>
+							</tr>
+						</table>
+					</fieldset>	
+					<fieldset>
+						<legend align= "center"><u>Qualification Details</u></legend>
+							<table border="0" width="100%">
+								<tr>
+									<th>Sr No.</th>
+									<th>Qualification</th>
+									<th>Board/University</th>
+									<th>Passing Year</th>
+									<th>Max Marks</th>
+									<th>Marks Obtain</th>
+									<th>Percentage</th>
+								</tr>
+								<tr>
+								<td>1</td>
+								<td>
+									<label for="name"></label>
+										<select id="name" name="name" size="0" >
+										<option value="select">Select</option>
+										<option value="mrs">Mr</option>
+										<option value="mrs">Mrs</option>
+										<option value="mrs">Other</option>
+										</select>
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+							</tr>
+							<tr>
+								<td>2</td>
+								<td>
+									<label for="name"></label>
+										<select id="name" name="name" size="0" >
+										<option value="select">Select</option>
+										<option value="mr">Mr</option>
+										<option value="mrs">Mrs</option>
+										<option value="mrs">Others</option>
+										</select>
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+							</tr>
+							<tr>
+								<td>3</td>
+								<td>
+									<label for="name"></label>
+										<select id="name" name="name" size="0" >
+										<option value="select">Select</option>
+										<option value="mr">Mr</option>
+										<option value="mrs">Mrs</option>
+										<option value="mrs">Others</option>
+										</select>
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+							</tr>
+							<tr>
+								<td>4</td>
+								<td>
+									<label for="name"></label>
+										<select id="name" name="name" size="0" >
+										<option value="select">Select</option>
+										<option value="mr">Mr</option>
+										<option value="mrs">Mrs</option>
+										<option value="mrs">Others</option>
+										</select>
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>	
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+								<td>
+									<label for "mname"></label>
+									<input type="text" id="mname" name="mname">	
+								</td>
+							</tr>
+						</table>
+							</fieldset>
+					<fieldset>
+							<legend align= "center"><u>Language Knowledge</u></legend>
+							<table border="0" width="100%">
+								<tr>
+									<td>Language</td>
+									<td>Reading</td>
+									<td>Writing</td>
+									<td>Spoken</td>
+								</tr>
+								<tr>
+									<td>Hindi</td>
+									<td>
+										<input type="checkbox" id="hindi" name="lang">
+										<label for="hindi"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="reading" name="lang">
+										<label for="raeding"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="spoken" name="lang" >
+										<label for="spoken"></label>
+									</td>
+								</tr>
+								<tr>
+									<td>English</td>
+									<td>
+										<input type="checkbox" id="hindi" name="lang">
+										<label for="hindu"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="reading" name="lang">
+										<label for="reading"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="spoken" name="lang"">
+										<label  for="spoken"></label>
+									</td>
+								</tr>
+								<tr>
+									<td>Urdu</td>
+									<td>
+										<input type="checkbox" id="hindi" name="lang" >
+										<label for="hindu"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="reading" name="lang" >
+										<label for="reading"></label>
+									</td>
+									<td>
+										<input type="checkbox" id="spoken" name="lang" >
+										<label for="spoken"></label>
+									</td>
+								</tr>
+								</table>
+							</fieldset>	
+							<fieldset>
+							<legend align= "center">Identification Details</legend>
+							<table border="0" width="100%">
+								<tr>
+									<td>Aadhar Card Number</td>
+									<td>
+										<label for "adno"></label>
+										<input type="number" id="adno" name="fname">	
+									</td>
+									<td>Pan Card Number</td>
+									<td>
+										<label for "text"></label>
+										<input type="text" id="text" name="fname">	
+									</td>
+								</tr>
+								<tr>
+									<td>Upload Photo</td>
+									<td>
+										<label for ="myfile" ></label>
+										<input type="file" id="myfile" name="myfile">
+									</td>
+									<td>Upload Signature</td>
+									<td>
+										<label for ="myfile" ></label>
+										<input type="file" id="myfile" name="myfile">
+									</td>
+									</tr>
+								</table>
+							</fieldset>
+								<tr>
+								<td align="center">
+									<input type="button" value="submit">&nbsp;&nbsp;&nbsp;
+									<input type="button" value="reset">
+								</td>	
+								</tr>
+		</thead>
+		</table>				
+	</form>				
+	</body>
+</html>
+
+
+	
